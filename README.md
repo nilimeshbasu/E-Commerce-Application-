@@ -1,16 +1,43 @@
-# React + Vite
+# NeonCart — Redux Toolkit E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-featured e-commerce web application built with **React**, **Vite**, and **Redux Toolkit**, featuring normalized product entities, asynchronous API fetching with fallback handling, memoized selectors, a dynamic pricing engine, simulated authentication with protected checkout, state persistence, and unit/integration tests.
 
-Currently, two official plugins are available:
+**Live Demo:** https://e-commerce-application-orpin-ten.vercel.app/  
+**Repository:** https://github.com/nilimeshbasu/E-Commerce-Application-
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Redux Toolkit Store (`configureStore`):** Centralizes `products`, `cart`, `auth`, and `orders` slices with custom action logging/analytics middleware and `localStorage` persistence.
+- **Normalized Catalog (`createEntityAdapter` + `createAsyncThunk` + `extraReducers`):** Fetches products from the Fake Store API with automatic fallback artwork and handles `pending`, `fulfilled`, and `rejected` states.
+- **Search, Filter & Sort (`createSelector`):** Memoized selectors power real-time keyword search, category filtering, price/rating sorting, and product detail views.
+- **Cart & Pricing Engine:** Add/remove items, update quantities, apply promo codes (such as `SAVE15`), and calculate subtotal, tier/promo discounts, tax, and final payable total.
+- **Simulated Auth & Checkout Flow:** Sign in/out, protect checkout access, place orders asynchronously, view confirmation banners, and inspect persisted order history.
+- **Testing:** Store reducers, memoized selectors, and async thunks verified using **Vitest**.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React, Vite, JavaScript (ES6+)
+- **State Management:** Redux Toolkit (`@reduxjs/toolkit`), React Redux (`react-redux`)
+- **Styling:** Custom CSS dark-gradient glassmorphism with responsive layout and SVG fallbacks
+- **Testing:** Vitest
+- **Deployment:** Vercel
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm
+
+### Installation & Local Development
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/nilimeshbasu/E-Commerce-Application-.git](https://github.com/nilimeshbasu/E-Commerce-Application-.git)
+   cd E-Commerce-Application-
